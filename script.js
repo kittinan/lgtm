@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const images = [];
     for (let i = 1; i <= TOTAL_IMAGES; i++) {
         const num = i.toString().padStart(2, '0');
-        images.push(`tun_lgtm_${num}.png`);
+        images.push(`tun_lgtm_${num}.webp`);
     }
 
     // Helper: Copy to Clipboard
