@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kittinan LGTM | The Ultimate Approval Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="title">Kittinan <span class="highlight">LGTM</span></h1>
+            <p class="subtitle">The definitive collection of approval stamps.</p>
+            
+            <button id="random-btn" class="btn btn-primary btn-large">
+                <span class="icon">🎲</span> Copy Random LGTM
+            </button>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <div id="gallery" class="gallery-grid">
+            <!-- Images will be injected here by script.js -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Built for quick PR approvals.</p>
+    </footer>
+
+    <div id="toast" class="toast hidden">
+        <div class="toast-icon">✅</div>
+        <div class="toast-content">
+            <span class="toast-title">Copied!</span>
+            <span class="toast-message">Markdown code ready to paste.</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
